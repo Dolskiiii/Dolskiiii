@@ -1,94 +1,83 @@
+# Dylan Nelson
 
-# Hello, I'm Dylan Nelson!
-<a href="https://www.linkedin.com/in/dylan-nelson-85735b32a/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://start.me/p/NQOQjM/startpage"><img src="https://img.shields.io/badge/-Start.me-00A4EF?&style=for-the-badge&logo=startdotme&logoColor=white" /></a>
+**Cybersecurity Undergraduate | Digital Forensics | OSINT | Defensive Security**
 
-I am currently a Junior enrolled at Saint Francis University. I am majoring in Cybersecurity and minoring in Computer Science and Philosophy. I come from the small town of Northern Cambria and am very interested in technology.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylan-m-nelson/)
+![GPA](https://img.shields.io/badge/GPA-3.73-B91C1C?style=flat-square)
+![Availability](https://img.shields.io/badge/Open_to-Cybersecurity_Internships-B91C1C?style=flat-square)
 
-## Objective
+## About Me
 
-Pursuing my degree in Cybersecurity, I plan to continue to build my skills in Digital Forensics and Penetration Testing. I aim to apply what I have learned in Digital Forensics to contribute to real-world investigations and assessments. I am very curious and love learning about new things and tools that can better my understanding in the field.
+I am a junior at Saint Francis University majoring in Cybersecurity with minors in Computer Science and Philosophy. My interests include digital forensics, open-source intelligence, defensive security, and authorized penetration testing.
 
-### Skills 
+I am seeking cybersecurity internship opportunities where I can apply my academic knowledge, strengthen my technical skills, and contribute to real-world security investigations and operations.
 
-<table>
-  <tr>
-    <td valign="top">
+## Education
 
-| Digital Forensics                             | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| Digital Forensics Precious Report       | <a href="https://github.com/Dolskiiii/Precious-Report">Precious Report</a>|
-| Digital Forensics Mantooth Report       | <a href="https://github.com/Dolskiiii/Mantooth-Report">Mantooth Report</a>|
-| Digital Forensics Washer Report         | <a href="https://github.com/Dolskiiii/Washer-Report">Washer Report</a>|
-| Digital Forensics Clampet Report        | <a href="https://github.com/Dolskiiii/Clampet-Report">Clampet Report</a>|
-| Magnet AXIOM Module 3 Report            | <a href="https://github.com/Dolskiiii/Magnet-AXIOM-Module-3">Module 3 Report</a>|
-| Magnet AXIOM Module 4 Report            | <a href="https://github.com/Dolskiiii/Magnet-AXIOM-Module-4">Module 4 Report</a>|
+- **Saint Francis University** — Cybersecurity undergraduate
+- **Minors:** Computer Science and Philosophy
+- **Cumulative GPA:** 3.73
 
- </td>
-    <td valign="top">
+## Technical Skills
 
-| Open Source Intelligence (OSINT)        | Associated Project               |
-|-----------------------------------------|----------------------------------|
-| OSINT Dojo Sakura Room                  | <a href="https://github.com/Dolskiiii/Sakura-Report">Sakura Report</a>|
-| Orkla Dragon Con Detective              | <a href="https://github.com/Dolskiiii/Orkla-Report">Orkla Report</a>|
+| Area | Skills and tools |
+| --- | --- |
+| Digital forensics | Magnet AXIOM, Autopsy, FTK Imager, Eric Zimmerman Tools, Registry Viewer |
+| OSINT | Open-source research, investigative reporting, evidence documentation |
+| Systems and networking | Linux administration, Bash fundamentals, TCP/IP, SSH, Windows Event Viewer |
+| Programming | Java, object-oriented programming, data structures, NetBeans |
+| Documentation | Technical reports, evidence screenshots, PicPick |
 
-</td>
-  </tr>
-</table>
+## Featured Projects
 
-### Digital Forensic Tools Used
-<a href="https://www.autopsy.com/"><img src="https://img.shields.io/badge/-Autopsy-2E86C1?&style=for-the-badge&logo=autopsy&logoColor=white" />
-</a>
-- A digital forensics platform used to analyze hard drives or forensic images of hard drives.
+| Project | Focus | Status |
+| --- | --- | --- |
+| Digital Forensics Portfolio | Six academic forensic investigation reports | Completed coursework |
+| OSINT Investigations | Two documented open-source intelligence exercises | Completed coursework |
+| Raspberry Pi Security Homelab | Planned DNS filtering, WireGuard VPN, system hardening and security documentation | Planning / development |
+| CyberWatch | AI-assisted cybersecurity intelligence dashboard for news, vulnerabilities and advisories | Ongoing |
+| CyberCareer Tracker | AI-assisted internship tracking and career intelligence platform | Ongoing |
 
-<br/>
+The ongoing platforms are private projects; public documentation may be added separately.
 
-<a href="https://ericzimmerman.github.io/#!index.md"><img src="https://img.shields.io/badge/-Eric%20Zimmerman%20Tools-333333?&style=for-the-badge&logo=github&logoColor=white" />
-</a>
-- An enhanced Windows registry analysis tool used to examine and interpret registry hives.
+## Digital Forensics Portfolio
 
-<br/>
+| Investigation | Report |
+| --- | --- |
+| Precious forensic image | [Precious Report](https://github.com/Dolskiiii/Precious-Report) |
+| Mantooth forensic image | [Mantooth Report](https://github.com/Dolskiiii/Mantooth-Report) |
+| Washer forensic image | [Washer Report](https://github.com/Dolskiiii/Washer-Report) |
+| Clampet forensic image | [Clampet Report](https://github.com/Dolskiiii/Clampet-Report) |
+| Magnet AXIOM Module 3 | [Module 3 Report](https://github.com/Dolskiiii/Magnet-AXIOM-Module-3) |
+| Magnet AXIOM Module 4 | [Module 4 Report](https://github.com/Dolskiiii/Magnet-AXIOM-Module-4) |
 
-<a href="https://www.exterro.com/digital-forensics-software/ftk-imager"><img src="https://img.shields.io/badge/-FTK%20Imager-5A2D82?&style=for-the-badge&logo=exterro&logoColor=white" />
-</a>
-- A forensic tool used to create a bit-by-bit copy of a storage device without altering the original data.
+## OSINT Portfolio
 
-<br/>
+| Investigation | Report |
+| --- | --- |
+| OSINT Dojo Sakura Room | [Sakura Report](https://github.com/Dolskiiii/Sakura-Report) |
+| Orkla Dragon Con Detective | [Orkla Report](https://github.com/Dolskiiii/Orkla-Report) |
 
-<a href="https://www.exterro.com/ftk-product-downloads/registry-viewer-2-0-0"><img src="https://img.shields.io/badge/-Registry%20Viewer-5A2D82?&style=for-the-badge&logo=exterro&logoColor=white" />
-</a>
-- A software tool used to access, read, and analyze the Windows Registry.
+## Tools and Resources
 
-<br/>
+- [Autopsy](https://www.autopsy.com/) — forensic image and file-system analysis
+- [Eric Zimmerman Tools](https://ericzimmerman.github.io/#!index.md) — Windows artifact analysis
+- [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager) — forensic acquisition and evidence preview
+- [Registry Viewer](https://www.exterro.com/ftk-product-downloads/registry-viewer-2-0-0) — Windows Registry analysis
+- [Magnet AXIOM](https://www.magnetforensics.com/products/magnet-axiom/) — digital evidence analysis and correlation
+- Windows Event Viewer — system and security event analysis
+- [PicPick](https://picpick.app/en/) — evidence screenshot documentation
+- [OSINT resource collection](https://start.me/p/NQOQjM/startpage)
 
-<a href="https://picpick.app/en/"><img src="https://img.shields.io/badge/-PicPick-2DBE60?&style=for-the-badge&logo=windows&logoColor=white" />
-</a>
-- Used to capture and edit images to highlight important forensic information clearly.
+## Current Learning Priorities
 
-<br/>
+- Security operations, incident response and threat intelligence
+- Linux administration, network security and system hardening
+- Practical cybersecurity exercises through TryHackMe and authorized lab environments
+- Vulnerability management and professional technical documentation
 
-<a href="https://www.magnetforensics.com/products/magnet-axiom/"><img src="https://img.shields.io/badge/-Magnet%20AXIOM-1F4ED8?&style=for-the-badge&logo=magento&logoColor=white" />
-</a> 
-- A paid digital forensics platform used to collect, analyze, and correlate evidence from computers, mobile devices, and cloud data in a single case.
+## Connect
 
-<br/>
-<img src="https://img.shields.io/badge/-Windows%20Event%20Viewer-0078D4?&style=for-the-badge&logo=windows&logoColor=white" />
-</a>
+I welcome opportunities to learn from cybersecurity professionals, collaborate on authorized projects, and discuss internship opportunities.
 
-- Used to view detailed logs of events on a Windows system.
-
-<br/>
-
-*Most tools used are open source and can be downloaded and used by anyone.*
-
-
-## Projects
-- <a href="https://github.com/Dolskiiii/Precious-Report">Precious Image Report</a>
-- <a href="https://github.com/Dolskiiii/Mantooth-Report">Mantooth Image Report</a>
-- <a href="https://github.com/Dolskiiii/Washer-Report">Washer Image Report</a>
-- <a href="https://github.com/Dolskiiii/Clampet-Report">Clampet Image Report</a>
-- <a href="https://github.com/Dolskiiii/Magnet-AXIOM-Module-3">Magnet AXIOM Module 3 Report</a>
-- <a href="https://github.com/Dolskiiii/Magnet-AXIOM-Module-4">Magnet AXIOM Module 4 Report</a>
-- <a href="https://github.com/Dolskiiii/Sakura-Report">Sakura Report</a>
-- <a href="https://github.com/Dolskiiii/Orkla-Report">Orkla Report</a>
-
+[Connect with me on LinkedIn](https://www.linkedin.com/in/dylan-m-nelson/)
