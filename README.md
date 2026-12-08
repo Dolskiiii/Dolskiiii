@@ -3,6 +3,7 @@
 **Cybersecurity Undergraduate | Digital Forensics | OSINT | Defensive Security**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylan-m-nelson/)
+[![Start.me](https://img.shields.io/badge/Start.me-Cybersecurity_Resource_Hub-B91C1C?style=flat-square)](https://start.me/p/NQOQjM/startpage)
 ![GPA](https://img.shields.io/badge/GPA-3.73-B91C1C?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open_to-Cybersecurity_Internships-B91C1C?style=flat-square)
 
@@ -67,7 +68,7 @@ The ongoing platforms are private projects; public documentation may be added se
 - [Magnet AXIOM](https://www.magnetforensics.com/products/magnet-axiom/) — digital evidence analysis and correlation
 - Windows Event Viewer — system and security event analysis
 - [PicPick](https://picpick.app/en/) — evidence screenshot documentation
-- [OSINT resource collection](https://start.me/p/NQOQjM/startpage)
+- [Cybersecurity Resource Hub (Start.me)](https://start.me/p/NQOQjM/startpage) — curated OSINT, digital forensics, threat intelligence, vulnerability management, and training resources
 
 ## Current Learning Priorities
 
